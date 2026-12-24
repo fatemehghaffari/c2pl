@@ -1,0 +1,1765 @@
+{
+  "campaign": "followup_confirm_active",
+  "tasks": [
+    {
+      "name": "confirm_active_factorial_d32_k1_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30000,
+        30001,
+        30002,
+        30003,
+        30004,
+        30005,
+        30006,
+        30007,
+        30008,
+        30009
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30010,
+        30011,
+        30012,
+        30013,
+        30014,
+        30015,
+        30016,
+        30017,
+        30018,
+        30019
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30020,
+        30021,
+        30022,
+        30023,
+        30024,
+        30025,
+        30026,
+        30027,
+        30028,
+        30029
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30030,
+        30031,
+        30032,
+        30033,
+        30034,
+        30035,
+        30036,
+        30037,
+        30038,
+        30039
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30040,
+        30041,
+        30042,
+        30043,
+        30044,
+        30045,
+        30046,
+        30047,
+        30048,
+        30049
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30050,
+        30051,
+        30052,
+        30053,
+        30054,
+        30055,
+        30056,
+        30057,
+        30058,
+        30059
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30060,
+        30061,
+        30062,
+        30063,
+        30064,
+        30065,
+        30066,
+        30067,
+        30068,
+        30069
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30070,
+        30071,
+        30072,
+        30073,
+        30074,
+        30075,
+        30076,
+        30077,
+        30078,
+        30079
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30080,
+        30081,
+        30082,
+        30083,
+        30084,
+        30085,
+        30086,
+        30087,
+        30088,
+        30089
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30090,
+        30091,
+        30092,
+        30093,
+        30094,
+        30095,
+        30096,
+        30097,
+        30098,
+        30099
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30000,
+        30001,
+        30002,
+        30003,
+        30004,
+        30005,
+        30006,
+        30007,
+        30008,
+        30009
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30010,
+        30011,
+        30012,
+        30013,
+        30014,
+        30015,
+        30016,
+        30017,
+        30018,
+        30019
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30020,
+        30021,
+        30022,
+        30023,
+        30024,
+        30025,
+        30026,
+        30027,
+        30028,
+        30029
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30030,
+        30031,
+        30032,
+        30033,
+        30034,
+        30035,
+        30036,
+        30037,
+        30038,
+        30039
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30040,
+        30041,
+        30042,
+        30043,
+        30044,
+        30045,
+        30046,
+        30047,
+        30048,
+        30049
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30050,
+        30051,
+        30052,
+        30053,
+        30054,
+        30055,
+        30056,
+        30057,
+        30058,
+        30059
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30060,
+        30061,
+        30062,
+        30063,
+        30064,
+        30065,
+        30066,
+        30067,
+        30068,
+        30069
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30070,
+        30071,
+        30072,
+        30073,
+        30074,
+        30075,
+        30076,
+        30077,
+        30078,
+        30079
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30080,
+        30081,
+        30082,
+        30083,
+        30084,
+        30085,
+        30086,
+        30087,
+        30088,
+        30089
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d32_k1_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 32,
+        "weak": 1,
+        "n": 4096,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30090,
+        30091,
+        30092,
+        30093,
+        30094,
+        30095,
+        30096,
+        30097,
+        30098,
+        30099
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30000,
+        30001,
+        30002,
+        30003,
+        30004,
+        30005,
+        30006,
+        30007,
+        30008,
+        30009
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30010,
+        30011,
+        30012,
+        30013,
+        30014,
+        30015,
+        30016,
+        30017,
+        30018,
+        30019
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30020,
+        30021,
+        30022,
+        30023,
+        30024,
+        30025,
+        30026,
+        30027,
+        30028,
+        30029
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30030,
+        30031,
+        30032,
+        30033,
+        30034,
+        30035,
+        30036,
+        30037,
+        30038,
+        30039
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30040,
+        30041,
+        30042,
+        30043,
+        30044,
+        30045,
+        30046,
+        30047,
+        30048,
+        30049
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30050,
+        30051,
+        30052,
+        30053,
+        30054,
+        30055,
+        30056,
+        30057,
+        30058,
+        30059
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30060,
+        30061,
+        30062,
+        30063,
+        30064,
+        30065,
+        30066,
+        30067,
+        30068,
+        30069
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30070,
+        30071,
+        30072,
+        30073,
+        30074,
+        30075,
+        30076,
+        30077,
+        30078,
+        30079
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30080,
+        30081,
+        30082,
+        30083,
+        30084,
+        30085,
+        30086,
+        30087,
+        30088,
+        30089
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e0.001",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 0.001,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30090,
+        30091,
+        30092,
+        30093,
+        30094,
+        30095,
+        30096,
+        30097,
+        30098,
+        30099
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30000,
+        30001,
+        30002,
+        30003,
+        30004,
+        30005,
+        30006,
+        30007,
+        30008,
+        30009
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30010,
+        30011,
+        30012,
+        30013,
+        30014,
+        30015,
+        30016,
+        30017,
+        30018,
+        30019
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30020,
+        30021,
+        30022,
+        30023,
+        30024,
+        30025,
+        30026,
+        30027,
+        30028,
+        30029
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30030,
+        30031,
+        30032,
+        30033,
+        30034,
+        30035,
+        30036,
+        30037,
+        30038,
+        30039
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30040,
+        30041,
+        30042,
+        30043,
+        30044,
+        30045,
+        30046,
+        30047,
+        30048,
+        30049
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30050,
+        30051,
+        30052,
+        30053,
+        30054,
+        30055,
+        30056,
+        30057,
+        30058,
+        30059
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30060,
+        30061,
+        30062,
+        30063,
+        30064,
+        30065,
+        30066,
+        30067,
+        30068,
+        30069
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30070,
+        30071,
+        30072,
+        30073,
+        30074,
+        30075,
+        30076,
+        30077,
+        30078,
+        30079
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30080,
+        30081,
+        30082,
+        30083,
+        30084,
+        30085,
+        30086,
+        30087,
+        30088,
+        30089
+      ],
+      "phase": "confirmation"
+    },
+    {
+      "name": "confirm_active_factorial_d128_k4_e1",
+      "config": {
+        "family": "active_factorial",
+        "d": 128,
+        "weak": 4,
+        "n": 8192,
+        "users": 16,
+        "clusters": 4,
+        "target_epsilon": 1.0,
+        "val_n": 64,
+        "test_n": 512,
+        "pool_n": 2048,
+        "rounds": 500,
+        "protocols": [
+          "macro"
+        ],
+        "active_protocol": "macro",
+        "threshold_quantiles": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "method_subset": [
+          "individual",
+          "pooled",
+          "off_c2pl",
+          "oracle_clusters"
+        ]
+      },
+      "seeds": [
+        30090,
+        30091,
+        30092,
+        30093,
+        30094,
+        30095,
+        30096,
+        30097,
+        30098,
+        30099
+      ],
+      "phase": "confirmation"
+    }
+  ]
+}

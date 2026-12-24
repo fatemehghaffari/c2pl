@@ -1,0 +1,46 @@
+{
+  "campaign": "reddit_r004",
+  "tasks": [
+    {
+      "name": "masked_reddit_d128_n1000",
+      "config": {
+        "kind": "reddit",
+        "feature_file": "reddit_masked_roberta.pt",
+        "d": 128,
+        "n": 1000,
+        "min_train": 1000,
+        "active": false,
+        "rounds": 500,
+        "active_targets": [
+          0,
+          11,
+          22
+        ],
+        "pool_n": 2048
+      },
+      "seeds": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "workers": 1
+    }
+  ]
+}
